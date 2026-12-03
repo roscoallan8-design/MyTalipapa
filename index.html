@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1B3FA0">
+  <meta name="description" content="MyTalipapa — geotagged community concern reporting for Barangay Talipapa, Quezon City.">
+  <title>MyTalipapa</title>
+  <link rel="icon" href="assets/img/seal.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div id="app" aria-live="polite"></div>
+  <noscript><p style="padding:1rem">MyTalipapa needs JavaScript enabled.</p></noscript>
+
+  <script src="assets/vendor/leaflet/leaflet.js"></script>
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/algorithms.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/views-public.js"></script>
+  <script src="assets/js/views-resident.js"></script>
+  <script src="assets/js/views-staff.js"></script>
+  <script src="assets/js/views-field.js"></script>
+  <script src="assets/js/views-official.js"></script>
+  <script src="assets/js/views-admin.js"></script>
+  <script>
+    Store.init();
+    window.addEventListener('hashchange', UI.router);
+    UI.router();
+  </script>
+</body>
+</html>
